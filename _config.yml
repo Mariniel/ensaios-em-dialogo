@@ -1,0 +1,10 @@
+title: Ensaios em diálogo
+description: Ensaios de filosofia nascidos de conversas com uma inteligência artificial.
+aviso: Os textos deste blog foram gerados pelo Claude, IA da Anthropic, após uma sessão de conversas.
+lang: pt-BR
+timezone: America/Sao_Paulo
+permalink: /:title/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+exclude: [README.md]
