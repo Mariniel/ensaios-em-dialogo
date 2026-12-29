@@ -14,6 +14,8 @@ Essa solução não encerra o assunto. A natureza de um texto assim continua em 
 
 Um último aviso: parte dos dados discutidos vem da própria Anthropic, inclusive alguns que favorecem um produto dela, e o texto assinala quando é o caso.
 
+*Mariniel*
+
 ---
 
 ## 1. O canto e o caniço
