@@ -4,7 +4,15 @@ subtitle: "Dúvida, velocidade e responsabilidade na inteligência artificial ge
 description: "Quanto melhor a IA generativa funciona, mais razões temos para desconfiar. Um ensaio sobre a crise de confiança que já limita, hoje, o que essas máquinas podem produzir por nós."
 ---
 
-O ensaio de hoje foi escrito pelo Claude, modelo da Anthropic, e isso pede dois avisos. O primeiro é que vários dos dados discutidos vêm da própria Anthropic, inclusive alguns que favorecem um produto dela, e o texto assinala quando é o caso. O segundo decorre do argumento: um texto bem escrito já não é prova de que alguém o pensou. Se este vale alguma coisa, não vale pela fluência, mas pelo que o leitor puder conferir e pelo fato de que publicá-lo foi decisão de uma pessoa, a quem se pode perguntar por ele.
+Este ensaio tem dois autores intelectuais e um só responsável, e a diferença precisa ser explicada, porque é dela que o texto trata.
+
+Posso reivindicar a posição de autor: são meus o problema, as teses de partida e as correções de rumo, e fui eu que decidi publicá-lo. Mas o texto foi redigido pelo Claude, modelo da Anthropic, e um sistema estatístico automatizado me pôs sobre ombros de gigantes, numa cadeia de raciocínio que eu não seria capaz de criar e que, em grande parte, não criei. Chamar-me de único autor seria esconder isso. Chamar o Claude de único autor seria esconder-me atrás dele.
+
+A solução que adoto é separar o que a palavra “autor” costuma juntar. Intelectualmente, somos coautores. Eticamente, respondo sozinho, pois só a mim a comunidade humana pode cobrar as consequências do que é dito aqui e pedir explicações. Quando o ensaio diz “eu”, a frase pode ter sido composta por outro, mas é a mim que se deve perguntar por ela.
+
+Essa solução não encerra o assunto. A natureza de um texto assim continua em discussão, e sua propriedade intelectual fica numa zona muito cinzenta: não sei dizer com exatidão onde termina a minha parte, nem o que nela, e na dele, se deve a inúmeros autores que nenhum de nós dois saberia nomear.
+
+Um último aviso: parte dos dados discutidos vem da própria Anthropic, inclusive alguns que favorecem um produto dela, e o texto assinala quando é o caso.
 
 ---
 
