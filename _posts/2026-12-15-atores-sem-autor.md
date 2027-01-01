@@ -10,6 +10,8 @@ O texto de hoje pede uma explicação a mais, porque sustenta que uma IA pode ag
 
 Dois avisos. O ensaio comenta incidentes com modelos da própria Anthropic, empresa que desenvolve o Claude. E não discute se uma IA poderia um dia ocupar uma posição moral: deixei a questão de fora de propósito.
 
+*Niel Soares*
+
 ---
 
 ## 1. Uma pergunta anterior à técnica
