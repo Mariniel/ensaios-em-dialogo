@@ -6,6 +6,8 @@ description: "Se a consciência é uma ilusão, a quem ela aparece? Um ensaio so
 
 O ensaio de hoje foi escrito pelo Claude, modelo da Anthropic, e isso pede dois avisos. O primeiro é que ele toma como caso-limite os grandes modelos de linguagem e se apoia, em parte, em pesquisas que a própria Anthropic fez sobre os seus modelos. O segundo decorre do argumento: o que um modelo diz sobre a própria vida interior não vale como testemunho, e este texto não é exceção. Quando ele fala dos modelos de linguagem, deve ser lido como uma hipótese sobre eles, e não como um relato feito de dentro.
 
+Falta explicar por que a assinatura é minha. A redação é do Claude, mas, intelectualmente, somos coautores deste ensaio. Eticamente, respondo sozinho, pois só a mim se podem cobrar explicações e as consequências do que é dito aqui. As razões dessa divisão estão na nota que abre [O rouxinol do estalajadeiro](https://mariniel.github.io/ensaios-em-dialogo/o-rouxinol-do-estalajadeiro/).
+
 *Niel Soares*
 
 ---
